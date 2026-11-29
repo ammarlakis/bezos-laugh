@@ -15,13 +15,13 @@ async function playLaugh() {
     }).finally(() => { creatingPlayer = undefined; });
     await creatingPlayer;
   }
-  const { laugh } = await chrome.storage.local.get({ laugh: "classic" });
+  const { laugh, volume } = await chrome.storage.local.get({ laugh: "classic", volume: 100 });
   const choices = Object.keys(sounds);
   const selected = laugh === "shuffle"
     ? choices[Math.floor(Math.random() * choices.length)]
     : laugh;
   const file = Object.hasOwn(sounds, selected) ? sounds[selected].file : sounds.classic.file;
-  if (!await chrome.runtime.sendMessage({ type: "play-laugh", file })) {
+  if (!await chrome.runtime.sendMessage({ type: "play-laugh", file, volume: normalizeVolume(volume) / 100 })) {
     throw new Error("The laugh could not be played.");
   }
 }

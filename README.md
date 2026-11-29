@@ -18,7 +18,16 @@ Icon adapted from the [Jeff Bezos Laughing sticker on PNGEgg](https://www.pngegg
 
 ## Choose a laugh
 
-Right-click the toolbar icon and select **Options**. Choose **Classic laugh**, **Opening burst**, **Closing laugh**, or **Shuffle** to pick randomly for each playback. **Preview** plays the saved selection. The default is Classic. The two short options are excerpts from the full recording.
+Right-click the toolbar icon and select **Options**. Choose a laugh or select **Shuffle** to pick a clip at random for each playback. The volume slider applies to previews and checkout, from silent (0%) to full volume (100%). The defaults are Classic laugh and 100%.
+
+The four alternatives to Classic come from separate scenes in Stimulated’s compilation, with short fades at both ends.
+
+| Laugh | Source excerpt |
+| --- | --- |
+| 60 Minutes interview | [0:04–0:06](https://www.youtube.com/watch?v=VR4yf1vggXY&t=4s) |
+| Onstage chuckle | [0:26–0:29](https://www.youtube.com/watch?v=VR4yf1vggXY&t=26s) |
+| Blue studio laugh | [1:16–1:18](https://www.youtube.com/watch?v=VR4yf1vggXY&t=76s) |
+| Flight suit laugh | [1:31–1:33](https://www.youtube.com/watch?v=VR4yf1vggXY&t=91s) |
 
 ## Releases
 
