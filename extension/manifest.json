@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Bezos Laugh",
+  "version": "1.2.0",
+  "description": "Jeff Bezos laughs when you finish an Amazon order.",
+  "minimum_chrome_version": "116",
+  "permissions": ["offscreen", "storage"],
+  "options_ui": { "page": "options.html", "open_in_tab": false },
+  "background": { "service_worker": "background.js" },
+  "icons": {"16": "icons/laugh-16.png", "32": "icons/laugh-32.png", "48": "icons/laugh-48.png", "128": "icons/laugh-128.png"},
+  "action": {
+    "default_title": "Preview the Bezos laugh",
+    "default_icon": {"16": "icons/laugh-16.png", "32": "icons/laugh-32.png", "48": "icons/laugh-48.png", "128": "icons/laugh-128.png"}
+  },
+  "content_scripts": [{
+    "matches": [
+      "https://www.amazon.com/checkout/*", "https://www.amazon.com/gp/buy/thankyou*",
+      "https://www.amazon.ca/checkout/*", "https://www.amazon.ca/gp/buy/thankyou*",
+      "https://www.amazon.com.mx/checkout/*", "https://www.amazon.com.mx/gp/buy/thankyou*",
+      "https://www.amazon.com.br/checkout/*", "https://www.amazon.com.br/gp/buy/thankyou*",
+      "https://www.amazon.com.be/checkout/*", "https://www.amazon.com.be/gp/buy/thankyou*",
+      "https://www.amazon.fr/checkout/*", "https://www.amazon.fr/gp/buy/thankyou*",
+      "https://www.amazon.de/checkout/*", "https://www.amazon.de/gp/buy/thankyou*",
+      "https://www.amazon.ie/checkout/*", "https://www.amazon.ie/gp/buy/thankyou*",
+      "https://www.amazon.it/checkout/*", "https://www.amazon.it/gp/buy/thankyou*",
+      "https://www.amazon.nl/checkout/*", "https://www.amazon.nl/gp/buy/thankyou*",
+      "https://www.amazon.pl/checkout/*", "https://www.amazon.pl/gp/buy/thankyou*",
+      "https://www.amazon.es/checkout/*", "https://www.amazon.es/gp/buy/thankyou*",
+      "https://www.amazon.se/checkout/*", "https://www.amazon.se/gp/buy/thankyou*",
+      "https://www.amazon.com.tr/checkout/*", "https://www.amazon.com.tr/gp/buy/thankyou*",
+      "https://www.amazon.co.uk/checkout/*", "https://www.amazon.co.uk/gp/buy/thankyou*",
+      "https://www.amazon.com.au/checkout/*", "https://www.amazon.com.au/gp/buy/thankyou*",
+      "https://www.amazon.in/checkout/*", "https://www.amazon.in/gp/buy/thankyou*",
+      "https://www.amazon.co.jp/checkout/*", "https://www.amazon.co.jp/gp/buy/thankyou*",
+      "https://www.amazon.sg/checkout/*", "https://www.amazon.sg/gp/buy/thankyou*",
+      "https://www.amazon.eg/checkout/*", "https://www.amazon.eg/gp/buy/thankyou*",
+      "https://www.amazon.sa/checkout/*", "https://www.amazon.sa/gp/buy/thankyou*",
+      "https://www.amazon.co.za/checkout/*", "https://www.amazon.co.za/gp/buy/thankyou*",
+      "https://www.amazon.ae/checkout/*", "https://www.amazon.ae/gp/buy/thankyou*"
+    ],
+    "include_globs": ["*/thankyou*"],
+    "js": ["confirmation.js"]
+  }]
+}
